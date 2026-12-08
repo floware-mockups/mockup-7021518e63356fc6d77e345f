@@ -1,0 +1,253 @@
+{
+  "title": "Gestione delle manutenzioni del verde pubblico",
+  "description": "Richieste inventate ordinate per stato, priorità e quartiere, con viste per pianificare e registrare gli interventi.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "richieste",
+      "title": "Richieste",
+      "description": "Bacheca delle segnalazioni di manutenzione, suddivise per fase operativa.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Numero richiesta",
+        "Intervento",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "VG-451",
+          "Potatura alberi",
+          "Lumo",
+          "Alta",
+          "Da valutare"
+        ],
+        [
+          "VG-452",
+          "Ripristino aiuola",
+          "Vela",
+          "Media",
+          "Da assegnare"
+        ],
+        [
+          "VG-453",
+          "Rimozione ramo caduto",
+          "Nubi",
+          "Alta",
+          "In lavorazione"
+        ],
+        [
+          "VG-454",
+          "Sfalcio area verde",
+          "Lumo",
+          "Bassa",
+          "Da valutare"
+        ],
+        [
+          "VG-455",
+          "Controllo irrigazione",
+          "Vela",
+          "Media",
+          "In lavorazione"
+        ],
+        [
+          "VG-456",
+          "Sostituzione arbusto",
+          "Nubi",
+          "Bassa",
+          "Da assegnare"
+        ],
+        [
+          "VG-457",
+          "Potatura siepe",
+          "Lumo",
+          "Media",
+          "In lavorazione"
+        ],
+        [
+          "VG-458",
+          "Messa in sicurezza panchina",
+          "Vela",
+          "Bassa",
+          "Da valutare"
+        ]
+      ],
+      "form": [
+        "Numero richiesta",
+        "Intervento",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "interventi-pianificati",
+      "title": "Interventi pianificati",
+      "description": "Attività programmate con squadra incaricata e fase di esecuzione.",
+      "metrics": [
+        {
+          "label": "Interventi pianificati",
+          "value": "6"
+        },
+        {
+          "label": "Squadre coinvolte",
+          "value": "3"
+        },
+        {
+          "label": "Da completare",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Codice intervento",
+        "Attività",
+        "Quartiere",
+        "Squadra",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "IN-451",
+          "Potatura filare",
+          "Lumo",
+          "Rami Azzurri",
+          "Programmato"
+        ],
+        [
+          "IN-452",
+          "Sfalcio parco",
+          "Vela",
+          "Foglia Serena",
+          "In corso"
+        ],
+        [
+          "IN-453",
+          "Verifica impianto irriguo",
+          "Nubi",
+          "Goccia Verde",
+          "Da assegnare"
+        ],
+        [
+          "IN-454",
+          "Ripristino aiuola",
+          "Lumo",
+          "Foglia Serena",
+          "Programmato"
+        ],
+        [
+          "IN-455",
+          "Rimozione ramo",
+          "Vela",
+          "Rami Azzurri",
+          "In corso"
+        ],
+        [
+          "IN-456",
+          "Sostituzione arbusti",
+          "Nubi",
+          "Goccia Verde",
+          "Da assegnare"
+        ]
+      ],
+      "form": [
+        "Codice intervento",
+        "Attività",
+        "Quartiere",
+        "Squadra",
+        "Stato"
+      ]
+    },
+    {
+      "id": "verifiche-sul-territorio",
+      "title": "Verifiche sul territorio",
+      "description": "Esiti dei sopralluoghi e attività successive necessarie.",
+      "metrics": [
+        {
+          "label": "Verifiche registrate",
+          "value": "6"
+        },
+        {
+          "label": "Da programmare",
+          "value": "2"
+        },
+        {
+          "label": "Esiti regolari",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Codice verifica",
+        "Quartiere",
+        "Oggetto",
+        "Esito",
+        "Azione successiva"
+      ],
+      "rows": [
+        [
+          "VR-451",
+          "Lumo",
+          "Stabilità alberi",
+          "Regolare",
+          "Controllo periodico"
+        ],
+        [
+          "VR-452",
+          "Vela",
+          "Stato aiuola",
+          "Intervento necessario",
+          "Ripristino programmato"
+        ],
+        [
+          "VR-453",
+          "Nubi",
+          "Ramo caduto",
+          "Messa in sicurezza",
+          "Rimozione completata"
+        ],
+        [
+          "VR-454",
+          "Lumo",
+          "Condizioni del prato",
+          "Intervento necessario",
+          "Sfalcio da pianificare"
+        ],
+        [
+          "VR-455",
+          "Vela",
+          "Funzionamento irrigazione",
+          "Regolare",
+          "Controllo periodico"
+        ],
+        [
+          "VR-456",
+          "Nubi",
+          "Salute arbusti",
+          "Da approfondire",
+          "Nuova verifica"
+        ]
+      ],
+      "form": [
+        "Codice verifica",
+        "Quartiere",
+        "Oggetto",
+        "Esito",
+        "Azione successiva"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
